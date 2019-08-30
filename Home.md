@@ -1,8 +1,8 @@
-WAX CARVING MACHINE
+NEED STATEMENT
 
- 1) Introduction
+ 1)Wax carving
      
-     Wax carving is the shaping of wax using
+   Wax carving is the shaping of wax using
 tools usually associated with machining:
 rotary tools, saws, files and burins or
 gravers. Actual knives can be used and
