@@ -1,4 +1,4 @@
-A)WAX CARVING MACHINE
+WAX CARVING MACHINE
 
  1) Introduction
      
@@ -8,4 +8,4 @@ rotary tools, saws, files and burins or
 gravers. Actual knives can be used and
 most certainly are, but the hardness of the
 material is such that they are not the ideal
-tool, generally
+tool, generally.
