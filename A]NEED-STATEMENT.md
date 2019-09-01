@@ -1,11 +1,5 @@
 NEED STATEMENT
 
- 1)Wax carving
+ 1)Wax carving machine
      
-   Wax carving is the shaping of wax using
-tools usually associated with machining:
-rotary tools, saws, files and burins or
-gravers. Actual knives can be used and
-most certainly are, but the hardness of the
-material is such that they are not the ideal
-tool, generally.
+   A juvelry shope owner need a machine for shaping juvels using Wax.That should be easy to use and carry.
